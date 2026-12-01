@@ -1,0 +1,16 @@
+# Lint du backend, lancé en CI avant les tests
+line-length = 120
+target-version = "py312"
+
+[lint]
+# E/W : style PEP 8, F : erreurs (imports inutiles, noms indéfinis), I : ordre des imports,
+# UP : syntaxe Python moderne, B : pièges courants
+select = ["E", "W", "F", "I", "UP", "B"]
+
+[lint.flake8-bugbear]
+# File(...) et Form(...) en valeur par défaut : c'est la syntaxe normale de FastAPI
+extend-immutable-calls = ["fastapi.File", "fastapi.Form", "fastapi.Query", "fastapi.Depends"]
+
+[lint.per-file-ignores]
+# Les tests définissent leurs fixtures et imports au fil du fichier
+"tests/*" = ["E402"]

@@ -1,0 +1,5174 @@
+{
+  "tag": "v1.1-filtre",
+  "date": "2026-11-21T06:19:57",
+  "config": {
+    "k": 5,
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "llm_model": null,
+    "judge_model": null,
+    "chunk_max_chars": 1000,
+    "chunk_overlap_chars": 200
+  },
+  "summary": {
+    "n_questions": 139,
+    "n_in_corpus": 119,
+    "n_out_of_corpus": 20,
+    "k": 5,
+    "recall_at_5": 0.933,
+    "mrr": 0.797,
+    "retrieval_latency_p50_s": 0.087,
+    "faithfulness": null,
+    "correctness": null,
+    "citation_rate": null,
+    "false_refusal_rate": null,
+    "refusal_accuracy": null,
+    "answer_latency_p50_s": null,
+    "answer_latency_p95_s": null,
+    "n_errors": 0
+  },
+  "results": [
+    {
+      "id": "gl1-01",
+      "question": "Qui peut être considéré comme l'inventeur du premier ordinateur, et en quelle année ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          3
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_1_history_SE",
+          7
+        ],
+        [
+          "GL_1_history_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 21.212,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-02",
+      "question": "Quelles opérations la pascaline savait-elle faire ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          3
+        ]
+      ],
+      "hit_rank": 5,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.118,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-03",
+      "question": "Pourquoi est-il devenu souhaitable de séparer le matériel et le logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_1_history_SE",
+          13
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.094,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-04",
+      "question": "Comment le cours caractérise-t-il le matériel par rapport au logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          13
+        ]
+      ],
+      "hit_rank": 4,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.113,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-05",
+      "question": "Qu'est-ce que le Zuse S1 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          13
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.081,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-06",
+      "question": "Quelle était la vitesse d'horloge du Zuse S1 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_1_history_SE",
+          8
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.087,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-07",
+      "question": "Comment programmait-on le Zuse S1 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          18
+        ],
+        [
+          "GL_3_project_management_p1",
+          18
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.09,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-08",
+      "question": "À quoi servait l'ordinateur Colossus ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_1_history_SE",
+          4
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.118,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-09",
+      "question": "Quel ordinateur électronique de 1945 était Turing-complet ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          7
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.105,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-10",
+      "question": "L'Atanasoff-Berry Computer était-il programmable ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.166,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-11",
+      "question": "Que désignait le mot « computer » à l'époque des premiers ordinateurs électroniques ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          3
+        ],
+        [
+          "GL_1_history_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_1_history_SE",
+          7
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.103,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-12",
+      "question": "Quel a été l'apport d'Ada Lovelace à l'histoire du logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          7
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.102,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-13",
+      "question": "Que publie Turing en 1937 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          7
+        ],
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          8
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.095,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-14",
+      "question": "Quel a été le premier logiciel exécuté et sur quelle machine ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          8
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.107,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-15",
+      "question": "Combien de temps le premier logiciel a-t-il mis pour trouver sa réponse, et quelle était-elle ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          8
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.098,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-16",
+      "question": "Qui a créé le système A-0 et qu'est-ce que c'était ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.091,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-17",
+      "question": "En quelle année le COBOL a-t-il été créé et que signifie ce sigle ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.099,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-18",
+      "question": "Quel système informatique a été surnommé le « 4e astronaute » ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.095,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-19",
+      "question": "Quand a eu lieu la première conférence de l'OTAN sur le génie logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.097,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-20",
+      "question": "Qui a inventé l'expression « software engineering » ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          19
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.087,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-21",
+      "question": "Quels problèmes ont fait naître le besoin du génie logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          22
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.091,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-22",
+      "question": "Combien de lignes de code comptait Unix v1.0 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.089,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-23",
+      "question": "Combien de lignes de code représente Google d'après le cours ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.091,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-24",
+      "question": "Combien de lignes de code faisait le tout premier logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          8
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.094,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-25",
+      "question": "Quel est le risque d'abandon d'un projet d'un million de lignes de code ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          13
+        ],
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.094,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-26",
+      "question": "Quel est le risque d'abandon d'un projet de 100 000 lignes de code ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          13
+        ],
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.084,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-27",
+      "question": "Pourquoi le nombre de lignes de code par unité de temps est-il une mauvaise mesure ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_1_history_SE",
+          13
+        ],
+        [
+          "GL_2_intro_SE",
+          38
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.078,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-28",
+      "question": "Who built the Zuse S1 and when?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          5
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_1_history_SE",
+          3
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.074,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-29",
+      "question": "How many lines of code does Facebook have according to the course?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.099,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl1-30",
+      "question": "Are programming errors the main source of software defects?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_1_history_SE",
+          13
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          31
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.082,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-01",
+      "question": "Comment l'IEEE définit-il le génie logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.095,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-02",
+      "question": "Quelle définition du génie logiciel donne l'arrêté ministériel de 1983 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.088,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-03",
+      "question": "Pourquoi Margaret Hamilton a-t-elle commencé à parler de « software engineering » ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          5
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.094,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-04",
+      "question": "Où s'est tenue la conférence de 1968 sur le génie logiciel et qui la présidait ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.089,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-05",
+      "question": "À quels deux problèmes le génie logiciel devait-il répondre à sa création ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.094,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-06",
+      "question": "Quel est le prérequis du génie logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ]
+      ],
+      "hit_rank": 5,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.105,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-07",
+      "question": "Qu'est-ce que le SWEBOK ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          25
+        ],
+        [
+          "GL_2_intro_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          8
+        ],
+        [
+          "GL_2_intro_SE",
+          7
+        ]
+      ],
+      "hit_rank": 5,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.09,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-08",
+      "question": "Combien de domaines de connaissances compte le SWEBOK ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          25
+        ],
+        [
+          "GL_2_intro_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          8
+        ],
+        [
+          "GL_2_intro_SE",
+          7
+        ]
+      ],
+      "hit_rank": 4,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.092,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-09",
+      "question": "À quelle norme internationale correspond le SWEBOK ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          25
+        ],
+        [
+          "GL_2_intro_SE",
+          7
+        ],
+        [
+          "GL_2_intro_SE",
+          8
+        ]
+      ],
+      "hit_rank": 4,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.08,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-10",
+      "question": "Quels sont les domaines de fondations du SWEBOK ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          25
+        ],
+        [
+          "GL_2_intro_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          8
+        ],
+        [
+          "GL_2_intro_SE",
+          7
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.086,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-11",
+      "question": "Que couvre le domaine « exigences logicielles » du SWEBOK ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          25
+        ],
+        [
+          "GL_2_intro_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          8
+        ],
+        [
+          "GL_2_intro_SE",
+          7
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.092,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-12",
+      "question": "Que comprend la construction logicielle ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_2_intro_SE",
+          19
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.085,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-13",
+      "question": "Que couvre le domaine maintenance du SWEBOK ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          25
+        ],
+        [
+          "GL_2_intro_SE",
+          8
+        ],
+        [
+          "GL_2_intro_SE",
+          7
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.105,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-14",
+      "question": "Quels sont les trois volets de la gestion de configuration logicielle ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          17
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.769,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-15",
+      "question": "Que couvre la gestion de projet en génie logiciel (software engineering management) ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          18
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          22
+        ],
+        [
+          "GL_2_intro_SE",
+          19
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.135,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-16",
+      "question": "Que couvre la pratique professionnelle du génie logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          22
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          10
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.177,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-17",
+      "question": "Que soutient Fred Brooks dans « No Silver Bullet » ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          26
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.235,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-18",
+      "question": "Quelle est la différence entre complexité accidentelle et complexité essentielle ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          26
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_3_project_management_p1",
+          27
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.173,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-19",
+      "question": "Comment la norme ISO 9000:2015 définit-elle la qualité ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          28
+        ],
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          21
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.113,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-20",
+      "question": "Que signifie le sigle ISO ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          28
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.128,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-21",
+      "question": "Qu'est-ce qu'un logiciel fiable selon le cours ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.101,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-22",
+      "question": "Qu'est-ce que la portabilité d'un logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          29
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.104,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-23",
+      "question": "Qu'entend-on par ergonomie d'un logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          13
+        ],
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          4
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.095,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-24",
+      "question": "Quels sont les quatre types de coût de la qualité ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          30
+        ],
+        [
+          "GL_2_intro_SE",
+          21
+        ],
+        [
+          "GL_2_intro_SE",
+          16
+        ],
+        [
+          "GL_3_project_management_p1",
+          8
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.147,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-25",
+      "question": "Quelle différence entre défaillance interne et défaillance externe dans le coût de la qualité ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          30
+        ],
+        [
+          "GL_2_intro_SE",
+          21
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          31
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.128,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-26",
+      "question": "Qu'est-ce que l'assurance qualité logicielle (SQA) ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          31
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          21
+        ],
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          30
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.146,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-27",
+      "question": "Vérifier que 90 % du code est couvert par des tests unitaires, est-ce du test ou de l'assurance qualité ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          19
+        ],
+        [
+          "GL_2_intro_SE",
+          15
+        ],
+        [
+          "GL_2_intro_SE",
+          38
+        ],
+        [
+          "GL_2_intro_SE",
+          31
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ]
+      ],
+      "hit_rank": 4,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.409,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-28",
+      "question": "Citez des organismes de normalisation présentés dans le cours.",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          22
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ]
+      ],
+      "hit_rank": 3,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.169,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-29",
+      "question": "Que signifie AFNOR ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_3_project_management_p1",
+          7
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.077,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-30",
+      "question": "Qu'est-ce que la série de normes ISO 25000 (SQuaRE) ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          18
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.107,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-31",
+      "question": "Quelles sont les cinq parties de la série ISO 25000 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          13
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.11,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-32",
+      "question": "Combien de caractéristiques de qualité définit ISO 25010 et quelle norme suit-elle ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          28
+        ],
+        [
+          "GL_2_intro_SE",
+          21
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.23,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-33",
+      "question": "Quelles sont les sous-caractéristiques de la maintenabilité dans ISO 25010 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          16
+        ],
+        [
+          "GL_2_intro_SE",
+          33
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.13,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-34",
+      "question": "Quelles sont les sous-caractéristiques de la sécurité dans ISO 25010 ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          22
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.091,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-35",
+      "question": "Comment ISO 25010 définit-il l'utilisabilité ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.085,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-36",
+      "question": "Qu'est-ce qu'une inspection formelle du logiciel selon la NASA ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          35
+        ],
+        [
+          "GL_2_intro_SE",
+          36
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.099,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-37",
+      "question": "Quels rôles participent à une inspection formelle ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          35
+        ],
+        [
+          "GL_2_intro_SE",
+          36
+        ],
+        [
+          "GL_2_intro_SE",
+          37
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_3_project_management_p1",
+          16
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.084,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-38",
+      "question": "Quelles sont les cinq étapes d'une inspection formelle ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          36
+        ],
+        [
+          "GL_2_intro_SE",
+          35
+        ],
+        [
+          "GL_2_intro_SE",
+          37
+        ],
+        [
+          "GL_2_intro_SE",
+          15
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.077,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-39",
+      "question": "À quoi sert une liste de contrôle lors d'une inspection ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          37
+        ],
+        [
+          "GL_2_intro_SE",
+          17
+        ],
+        [
+          "GL_2_intro_SE",
+          36
+        ],
+        [
+          "GL_2_intro_SE",
+          35
+        ],
+        [
+          "GL_2_intro_SE",
+          15
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.081,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-40",
+      "question": "Le code représente-t-il tout le travail d'un ingénieur logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          38
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          22
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.086,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-41",
+      "question": "What does compatibility mean in ISO 25010?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          26
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.07,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-42",
+      "question": "Who wrote No Silver Bullet and when?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          26
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_2_intro_SE",
+          6
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.083,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-43",
+      "question": "What are the four types of cost of software quality?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          30
+        ],
+        [
+          "GL_2_intro_SE",
+          21
+        ],
+        [
+          "GL_2_intro_SE",
+          16
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          10
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.073,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl2-44",
+      "question": "When was the SWEBOK initiated and when was its last version published?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          7
+        ],
+        [
+          "GL_2_intro_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          25
+        ],
+        [
+          "GL_2_intro_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          8
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.074,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-01",
+      "question": "Qu'est-ce qu'un projet logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          4
+        ],
+        [
+          "GL_3_project_management_p1",
+          5
+        ],
+        [
+          "GL_3_project_management_p1",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.086,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-02",
+      "question": "Quels éléments composent un projet logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_3_project_management_p1",
+          5
+        ],
+        [
+          "GL_3_project_management_p1",
+          6
+        ],
+        [
+          "GL_3_project_management_p1",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          19
+        ]
+      ],
+      "hit_rank": 3,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.088,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-03",
+      "question": "Quel est le rôle du maître d'ouvrage ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          7
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.065,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-04",
+      "question": "Quelle est la différence entre maître d'ouvrage et maître d'œuvre ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          7
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          13
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.079,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-05",
+      "question": "Entre quels éléments le périmètre d'un projet doit-il trouver un équilibre ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          34
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_3_project_management_p1",
+          37
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.08,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-06",
+      "question": "Comment le SWEBOK v3 définit-il un processus logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          25
+        ],
+        [
+          "GL_2_intro_SE",
+          10
+        ],
+        [
+          "GL_2_intro_SE",
+          11
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.072,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-07",
+      "question": "Quelles sont les principales activités d'un projet logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          11
+        ],
+        [
+          "GL_3_project_management_p1",
+          20
+        ],
+        [
+          "GL_2_intro_SE",
+          22
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          19
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.069,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-08",
+      "question": "En quoi consiste la définition des objectifs d'un projet ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          6
+        ],
+        [
+          "GL_3_project_management_p1",
+          5
+        ],
+        [
+          "GL_3_project_management_p1",
+          34
+        ],
+        [
+          "GL_3_project_management_p1",
+          13
+        ],
+        [
+          "GL_3_project_management_p1",
+          12
+        ]
+      ],
+      "hit_rank": 4,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.071,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-09",
+      "question": "Qu'est-ce que l'analyse des besoins ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          14
+        ],
+        [
+          "GL_2_intro_SE",
+          12
+        ],
+        [
+          "GL_3_project_management_p1",
+          12
+        ],
+        [
+          "GL_3_project_management_p1",
+          24
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.078,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-10",
+      "question": "Qu'est-ce qu'une analyse de faisabilité ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          15
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_3_project_management_p1",
+          24
+        ],
+        [
+          "GL_3_project_management_p1",
+          12
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.073,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-11",
+      "question": "Qu'est-ce que la spécification des exigences ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          16
+        ],
+        [
+          "GL_2_intro_SE",
+          12
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_3_project_management_p1",
+          12
+        ],
+        [
+          "GL_3_project_management_p1",
+          24
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.068,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-12",
+      "question": "Qu'appelle-t-on la conception (design) dans un projet logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          13
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_2_intro_SE",
+          19
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.069,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-13",
+      "question": "Qu'est-ce que l'implémentation ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_3_project_management_p1",
+          18
+        ],
+        [
+          "GL_3_project_management_p1",
+          22
+        ]
+      ],
+      "hit_rank": 4,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.068,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-14",
+      "question": "Qu'est-ce qu'un test unitaire ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          19
+        ],
+        [
+          "GL_2_intro_SE",
+          15
+        ],
+        [
+          "GL_2_intro_SE",
+          31
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_2_intro_SE",
+          2
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.063,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-15",
+      "question": "Qu'est-ce que l'intégration ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          20
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.065,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-16",
+      "question": "Quelle est la différence entre validation et vérification ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          21
+        ],
+        [
+          "GL_3_project_management_p1",
+          29
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_3_project_management_p1",
+          27
+        ],
+        [
+          "GL_3_project_management_p1",
+          19
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.072,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-17",
+      "question": "Qu'est-ce que le déploiement d'un logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          22
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.072,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-18",
+      "question": "Qu'est-ce que la maintenance d'un logiciel ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          16
+        ],
+        [
+          "GL_3_project_management_p1",
+          23
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          18
+        ],
+        [
+          "GL_2_intro_SE",
+          17
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.068,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-19",
+      "question": "Qu'est-ce qu'un cycle de vie du développement logiciel (SDLC) ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          25
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ],
+        [
+          "GL_3_project_management_p1",
+          31
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.07,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-20",
+      "question": "Combien de modèles de cycle de vie sont largement utilisés selon le cours ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          33
+        ],
+        [
+          "GL_3_project_management_p1",
+          32
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.079,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-21",
+      "question": "Qui a proposé le modèle en cascade et quand ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          32
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.066,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-22",
+      "question": "Quels sont les avantages et inconvénients du modèle en cascade ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          27
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.089,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-23",
+      "question": "Qu'apporte le cycle en V par rapport au modèle en cascade ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_3_project_management_p1",
+          29
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.069,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-24",
+      "question": "Comment fonctionne le modèle incrémental ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_3_project_management_p1",
+          31
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.08,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-25",
+      "question": "Quels sont les avantages et inconvénients du modèle incrémental ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_3_project_management_p1",
+          31
+        ],
+        [
+          "GL_3_project_management_p1",
+          27
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.069,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-26",
+      "question": "Qu'est-ce que le modèle en spirale ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          32
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_2_intro_SE",
+          20
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.074,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-27",
+      "question": "Qui a proposé le modèle en spirale ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.081,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-28",
+      "question": "Quelle solution est apparue dans les années 2000 face à la rigidité des modèles classiques ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          33
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_3_project_management_p1",
+          32
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.11,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-29",
+      "question": "Qu'est-ce qu'un WBS (organigramme des tâches) ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_3_project_management_p1",
+          36
+        ],
+        [
+          "GL_3_project_management_p1",
+          34
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ]
+      ],
+      "hit_rank": 3,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.067,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-30",
+      "question": "Quelles sont les règles à respecter pour construire un WBS ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          36
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_3_project_management_p1",
+          34
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.063,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-31",
+      "question": "Qu'est-ce que la méthode PERT ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          37
+        ],
+        [
+          "GL_3_project_management_p1",
+          40
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ],
+        [
+          "GL_3_project_management_p1",
+          41
+        ],
+        [
+          "GL_3_project_management_p1",
+          42
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.068,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-32",
+      "question": "Comment calcule-t-on le temps estimé d'une tâche avec PERT ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          38
+        ],
+        [
+          "GL_3_project_management_p1",
+          40
+        ],
+        [
+          "GL_3_project_management_p1",
+          37
+        ],
+        [
+          "GL_3_project_management_p1",
+          41
+        ],
+        [
+          "GL_3_project_management_p1",
+          46
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.073,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-33",
+      "question": "D'où vient la formule du temps estimé de PERT ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          40
+        ],
+        [
+          "GL_3_project_management_p1",
+          37
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ],
+        [
+          "GL_3_project_management_p1",
+          43
+        ],
+        [
+          "GL_3_project_management_p1",
+          44
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.093,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-34",
+      "question": "A-t-on tendance à surestimer ou sous-estimer la durée des tâches ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          40
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.066,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-35",
+      "question": "Qu'est-ce que le chemin critique d'un projet ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          45
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_3_project_management_p1",
+          27
+        ],
+        [
+          "GL_3_project_management_p1",
+          34
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.051,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-36",
+      "question": "Comment trouve-t-on le chemin critique ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          45
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_2_intro_SE",
+          2
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.049,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-37",
+      "question": "Dans l'exemple PERT du cours, quelle est la durée totale du projet ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          37
+        ],
+        [
+          "GL_3_project_management_p1",
+          40
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ],
+        [
+          "GL_3_project_management_p1",
+          41
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.057,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-38",
+      "question": "Dans l'exemple PERT du cours, quelles tâches sont sur le chemin critique ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          37
+        ],
+        [
+          "GL_2_intro_SE",
+          2
+        ],
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_3_project_management_p1",
+          41
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.054,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-39",
+      "question": "Dans l'exemple PERT, quels sont les prédécesseurs de la tâche D ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          41
+        ],
+        [
+          "GL_3_project_management_p1",
+          42
+        ],
+        [
+          "GL_3_project_management_p1",
+          43
+        ],
+        [
+          "GL_3_project_management_p1",
+          44
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.074,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-40",
+      "question": "Dans l'exemple PERT, quand commence et se termine la tâche E ?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          43
+        ],
+        [
+          "GL_3_project_management_p1",
+          44
+        ],
+        [
+          "GL_3_project_management_p1",
+          40
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ],
+        [
+          "GL_3_project_management_p1",
+          37
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.058,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-41",
+      "question": "What is the difference between the project owner and the contractor?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          7
+        ],
+        [
+          "GL_1_history_SE",
+          13
+        ],
+        [
+          "GL_3_project_management_p1",
+          34
+        ],
+        [
+          "GL_3_project_management_p1",
+          36
+        ],
+        [
+          "GL_3_project_management_p1",
+          37
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.067,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-42",
+      "question": "What are the advantages of the incremental model?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_3_project_management_p1",
+          31
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          27
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.108,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-43",
+      "question": "What is the PERT expected time formula?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          40
+        ],
+        [
+          "GL_3_project_management_p1",
+          37
+        ],
+        [
+          "GL_3_project_management_p1",
+          38
+        ],
+        [
+          "GL_3_project_management_p1",
+          41
+        ],
+        [
+          "GL_3_project_management_p1",
+          42
+        ]
+      ],
+      "hit_rank": 1,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.213,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-44",
+      "question": "What does the V-model add to the waterfall model?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_3_project_management_p1",
+          29
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          27
+        ],
+        [
+          "GL_3_project_management_p1",
+          32
+        ]
+      ],
+      "hit_rank": 2,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.111,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "gl3-45",
+      "question": "Which SDLC model is risk driven?",
+      "in_corpus": true,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ],
+        [
+          "GL_3_project_management_p1",
+          25
+        ],
+        [
+          "GL_3_project_management_p1",
+          32
+        ],
+        [
+          "GL_1_history_SE",
+          13
+        ]
+      ],
+      "hit_rank": 4,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.099,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-01",
+      "question": "Qui a gagné la Coupe du monde de football en 2018 ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ],
+        [
+          "GL_1_history_SE",
+          12
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.099,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-02",
+      "question": "Donne-moi une recette de gâteau au chocolat.",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.083,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-03",
+      "question": "Quelle est la capitale de l'Australie ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.077,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-04",
+      "question": "Comment se déroule un sprint dans la méthode Scrum ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          18
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.078,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-05",
+      "question": "Explique le patron de conception Singleton.",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.095,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-06",
+      "question": "Comment construire un diagramme de classes UML ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          13
+        ],
+        [
+          "GL_2_intro_SE",
+          2
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.088,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-07",
+      "question": "À quoi sert la commande git rebase ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_2_intro_SE",
+          18
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.074,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-08",
+      "question": "Comment mettre en place une chaîne d'intégration continue CI/CD ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.08,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-09",
+      "question": "Comment fonctionne le modèle COCOMO d'estimation des coûts ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          15
+        ],
+        [
+          "GL_3_project_management_p1",
+          8
+        ],
+        [
+          "GL_1_history_SE",
+          13
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.088,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-10",
+      "question": "Comment réaliser un diagramme de Gantt ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_3_project_management_p1",
+          48
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.079,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-11",
+      "question": "Qui a fondé Microsoft ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          5
+        ],
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.072,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-12",
+      "question": "Quelle est la complexité moyenne du tri rapide ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ],
+        [
+          "GL_2_intro_SE",
+          2
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.083,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-13",
+      "question": "Comment fonctionne la descente de gradient en apprentissage automatique ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_3_project_management_p1",
+          30
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          24
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.083,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-14",
+      "question": "Comment fonctionne le protocole TCP ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          2
+        ],
+        [
+          "GL_2_intro_SE",
+          22
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_1_history_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.064,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-15",
+      "question": "Qu'est-ce que le test de mutation ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          15
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_3_project_management_p1",
+          19
+        ],
+        [
+          "GL_2_intro_SE",
+          1
+        ],
+        [
+          "GL_2_intro_SE",
+          2
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.091,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-16",
+      "question": "Quelle est la différence entre SQL et NoSQL ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_2_intro_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          4
+        ],
+        [
+          "GL_2_intro_SE",
+          32
+        ],
+        [
+          "GL_2_intro_SE",
+          34
+        ],
+        [
+          "GL_1_history_SE",
+          4
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.098,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-17",
+      "question": "Qu'est-ce que le développement piloté par les tests (TDD) ?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_3_project_management_p1",
+          26
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_2_intro_SE",
+          15
+        ],
+        [
+          "GL_3_project_management_p1",
+          33
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.076,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-18",
+      "question": "What is a Kanban board?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          36
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ],
+        [
+          "GL_1_history_SE",
+          5
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ],
+        [
+          "GL_1_history_SE",
+          9
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.075,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-19",
+      "question": "What is the weather like in Cotonou today?",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_1_history_SE",
+          11
+        ],
+        [
+          "GL_2_intro_SE",
+          14
+        ],
+        [
+          "GL_1_history_SE",
+          6
+        ],
+        [
+          "GL_2_intro_SE",
+          38
+        ],
+        [
+          "GL_3_project_management_p1",
+          35
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.09,
+      "answer_s": null,
+      "errors": []
+    },
+    {
+      "id": "hors-20",
+      "question": "Explain inheritance in object-oriented programming.",
+      "in_corpus": false,
+      "retrieved": [
+        [
+          "GL_3_project_management_p1",
+          28
+        ],
+        [
+          "GL_2_intro_SE",
+          38
+        ],
+        [
+          "GL_3_project_management_p1",
+          18
+        ],
+        [
+          "GL_3_project_management_p1",
+          31
+        ],
+        [
+          "GL_1_history_SE",
+          10
+        ]
+      ],
+      "hit_rank": null,
+      "answer": null,
+      "refused": null,
+      "cited": null,
+      "faithful": null,
+      "correct": null,
+      "judge_reason": null,
+      "retrieval_s": 0.087,
+      "answer_s": null,
+      "errors": []
+    }
+  ]
+}

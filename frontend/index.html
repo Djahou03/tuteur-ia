@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tuteur IA</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Pas de build : React vient du CDN et Babel compile le JSX dans le navigateur.
+       Suffisant pour le développement ; une version publique passerait par Vite. -->
+  <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.26.10/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="js/api.js"></script>
+
+  <!-- Sans système de modules, chaque fichier expose ses composants en global :
+       l'ordre de chargement compte, App.jsx en dernier. -->
+  <script type="text/babel" src="js/Citations.jsx"></script>
+  <script type="text/babel" src="js/ChatPage.jsx"></script>
+  <script type="text/babel" src="js/CoursesPage.jsx"></script>
+  <script type="text/babel" src="js/QuizPage.jsx"></script>
+  <script type="text/babel" src="js/App.jsx"></script>
+</body>
+</html>

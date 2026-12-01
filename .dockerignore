@@ -1,0 +1,10 @@
+# Seuls backend/ et frontend/ entrent dans l'image
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.env
+data
+evaluation
+.git
+.github

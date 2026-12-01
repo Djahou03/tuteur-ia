@@ -1,0 +1,45 @@
+# docker compose up -d db      base seule, l'API tourne alors en local avec uvicorn
+# docker compose up --build    base et API ensemble
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: tuteur
+      POSTGRES_PASSWORD: tuteur
+      POSTGRES_DB: tuteur
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tuteur -d tuteur"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    env_file:
+      - path: ./backend/.env
+        required: false
+    environment:
+      DATABASE_URL: postgresql://tuteur:tuteur@db:5432/tuteur
+      DATA_DIR: /data/raw
+      FRONTEND_DIR: /frontend
+      LLM_BASE_URL: ${LLM_BASE_URL:-http://host.docker.internal:11434/v1}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # accès à Ollama, qui tourne hors de Docker
+    volumes:
+      - ./data:/data
+      - ./frontend:/frontend                   # modifications de l'interface visibles sans reconstruire l'image
+      - hf-cache:/root/.cache/huggingface      # modèle d'embeddings gardé d'un redémarrage à l'autre
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  hf-cache:
